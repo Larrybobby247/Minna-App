@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+*{
+    
+    box-sizing: border-box;
+}
+
+body{
+    overflow-x: hidden;
+    
+}
+
+@theme {
+    --color-grey: #808080;
+    --color-light: #ececec;
+}
+
+@layer components {
+    .card{
+        @apply flex flex-col gap-3 md:mb-12
+    }
+
+    .nav-links{
+        @apply text-xl cursor-pointer 
+    }
+
+    .product-btn{
+        @apply border px-4 py-2 bg-transparent transition duration-300 hover:bg-black hover:text-white cursor-pointer
+    }
+}
+
+li{
+    list-style-type: none;
+}
+
+.show{
+    left: 0%;
+}
+
+.show-cart{
+    right: 0;
+    opacity: 1;
+}
+
+.carousel{
+    overflow-x: auto;
+
+}
+
+.carousel::-webkit-scrollbar{
+    display: none;
+}
+
+.group{
+    animation: spinn 5s infinite linear;
+}
+
+@keyframes spinn{
+    from{translate: 0;}
+    to{translate: -100%;}
+}
